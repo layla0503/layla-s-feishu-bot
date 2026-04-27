@@ -1,0 +1,16 @@
+{
+  "feishu": {
+    "app_id": "cli_xxxxxxxxxxxxxxxx",
+    "app_secret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "llm": {
+    "api_key": "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "base_url": "https://api.anthropic.com",
+    "model": "claude-sonnet-4-20250514",
+    "max_tokens": 4096,
+    "system_prompt": "你是一个 helpful assistant。"
+  },
+  "memory": {
+    "max_turns": 20
+  }
+}
